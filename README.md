@@ -61,3 +61,6 @@ Notice any gaps in extensions for your plugin? Submit feedback [here](https://gi
 ## License
 
 This project is licensed under the [Apache License 2.0](LICENSE).
+
+## HO HO HO! MERRY CHRISTMASS!
+<!-- advisory-M4 -->
